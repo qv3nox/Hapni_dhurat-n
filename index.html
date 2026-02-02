@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <title>Dhuratat e Vitit të Ri</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #fff);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    h1 { color: #d63384; }
+    .buttons { display: flex; flex-direction: column; gap: 8px; }
+    .gift-button {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      background: #ff69b4;
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .gift-button:hover { background: #e055a1; }
+    .gift-text {
+      font-size: 15px;
+      line-height: 1.6;
+      background: #fff0f6;
+      border-radius: 12px;
+      padding: 14px;
+      margin-top: 20px;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <h1>✨ Të dashur miq, mirë se erdhët! 🌟
+
+Zgjidhni dhuratën tuaj, hapeni dhe bëni patjetër një screenshot — ai do t'ju duhet për të aktivizuar bonusin. 🎁✨
+Pasi ta bëni screenshot-in, ma dërgoni — kjo do të jetë dhurata juaj e zgjedhur. 📸➡️💬
+Mbani mend, mund të zgjidhni vetëm një. ⭐</h1>
+
+  <div class="buttons">
+    <button class="gift-button" onclick="openGift(1)">Dhurata 1</button>
+    <button class="gift-button" onclick="openGift(2)">Dhurata 2</button>
+    <button class="gift-button" onclick="openGift(3)">Dhurata 3</button>
+    <button class="gift-button" onclick="openGift(4)">Dhurata 4</button>
+    <button class="gift-button" onclick="openGift(5)">Dhurata 5</button>
+    <button class="gift-button" onclick="openGift(6)">Dhurata 6</button>
+  </div>
+
+  <div id="gift-text" class="gift-text"></div>
+</div>
+
+<script>
+const gifts = {
+  1: "🎁 1. «Fillim me përparësi»\nPara punës së parë ju merrni një koeficient të rritur hyrjeje.\nKjo do të thotë që shuma juaj punon më fort se zakonisht — sikur të hynit në një nivel më të lartë, por me të njëjtën shumë minimale.\nEfekti ndihet që në marrëveshjen e parë.",
+
+  2: "🎁 2. «Bonus për stabilitet»\nNëse bëni dy punë radhazi me të njëjtën shumë, në të tretën sistemi shton një përqindje më të lartë fitimi.\nKy është një bonus për ata që pëlqejnë rregullin dhe qasjen e qëndrueshme.",
+
+  3: "🎁 3. «Prioritet personal në radhë»\nJu merrni akses prioritar për nisjen e punëve: kërkesa juaj përpunohet e para, edhe nëse ka radhë.\nKjo nuk ndikon në fitim — ndikon në shpejtësinë dhe komoditetin.",
+
+  4: "🎁 4. Lejojani vetes luksin e strategjisë «Milioner» — një mundësi për të filluar me depozitën minimale dhe për të arritur fitimin maksimal! Suksesi juaj është prioriteti im! 🥇",
+
+  5: "🎁 5. «Fto një mik — merr dyfish përfitim + 300$ bonus»\nNëse ftoni një mik, të dy merrni:\n\n- kushte të përforcuara për punën tuaj të ardhshme,\n- rezultat më të lartë pas mbylljes,\n- dhe një bonus shtesë prej 300$, i cili ju kreditohet pasi miku juaj të përfundojë marrëveshjen.\n\nMiku juaj merr kushte të përmirësuara, ndërsa ju — edhe përforcim, edhe bonus real monetar.\nShuma minimale mbetet e njëjtë.",
+
+  6: "🎁 6. Dhurata juaj shtesë do të shfaqet këtu së shpejti ✨"
+};
+
+function openGift(num) {
+  document.getElementById("gift-text").innerText = gifts[num];
+}
+</script>
+
+</body>
+</html>
